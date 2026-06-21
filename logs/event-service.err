@@ -1,0 +1,3 @@
+2026/06/21 19:08:53 PostgreSQL not available (failed to ping database: pq: autenticação do tipo senha falhou para o usuário "streamops"), using in-memory storage
+2026/06/21 19:08:53 Using in-memory storage
+2026/06/21 19:08:53 Event service starting on port 8084

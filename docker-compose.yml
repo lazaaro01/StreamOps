@@ -1,0 +1,166 @@
+version: "3.9"
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: streamops
+      POSTGRES_USER: streamops
+      POSTGRES_PASSWORD: streamops123
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U streamops"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  event-service:
+    build: ./event-service
+    ports:
+      - "8084:8084"
+    environment:
+      PORT: "8084"
+      DB_HOST: postgres
+      DB_PORT: "5432"
+      DB_USER: streamops
+      DB_PASSWORD: streamops123
+      DB_NAME: streamops
+      REDIS_URL: redis:6379
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+  catalog-service:
+    build: ./catalog-service
+    ports:
+      - "8081:8081"
+    environment:
+      PORT: "8081"
+      EVENT_SERVICE_URL: "http://event-service:8084"
+    depends_on:
+      - event-service
+
+  stream-service:
+    build: ./stream-service
+    ports:
+      - "8082:8082"
+    environment:
+      PORT: "8082"
+      EVENT_SERVICE_URL: "http://event-service:8084"
+    depends_on:
+      - event-service
+
+  recommendation-service:
+    build: ./recommendation-service
+    ports:
+      - "8083:8083"
+    environment:
+      PORT: "8083"
+      EVENT_SERVICE_URL: "http://event-service:8084"
+    depends_on:
+      - event-service
+
+  monitoring-service:
+    build: ./monitoring-service
+    ports:
+      - "8085:8085"
+    environment:
+      PORT: "8085"
+      EVENT_SERVICE_URL: "http://event-service:8084"
+      CATALOG_URL: "http://catalog-service:8081"
+      STREAM_URL: "http://stream-service:8082"
+      RECOMMENDATION_URL: "http://recommendation-service:8083"
+      EVENT_URL: "http://event-service:8084"
+      RECOVERY_URL: "http://recovery-service:8086"
+      GATEWAY_URL: "http://api-gateway:8080"
+      CHECK_INTERVAL: "5"
+    depends_on:
+      - catalog-service
+      - stream-service
+      - recommendation-service
+      - event-service
+
+  recovery-service:
+    build: ./recovery-service
+    ports:
+      - "8086:8086"
+    environment:
+      PORT: "8086"
+      EVENT_SERVICE_URL: "http://event-service:8084"
+      CATALOG_URL: "http://catalog-service:8081"
+      STREAM_URL: "http://stream-service:8082"
+      RECOMMENDATION_URL: "http://recommendation-service:8083"
+      RECOVERY_DELAY: "3"
+    depends_on:
+      - event-service
+      - catalog-service
+      - stream-service
+      - recommendation-service
+
+  api-gateway:
+    build: ./api-gateway
+    ports:
+      - "8080:8080"
+    environment:
+      PORT: "8080"
+      CATALOG_URL: "http://catalog-service:8081"
+      STREAM_URL: "http://stream-service:8082"
+      RECOMMENDATION_URL: "http://recommendation-service:8083"
+      EVENT_URL: "http://event-service:8084"
+      MONITORING_URL: "http://monitoring-service:8085"
+      RECOVERY_URL: "http://recovery-service:8086"
+    depends_on:
+      - catalog-service
+      - stream-service
+      - recommendation-service
+      - event-service
+      - monitoring-service
+      - recovery-service
+
+  frontend:
+    image: nginx:alpine
+    ports:
+      - "3000:80"
+    volumes:
+      - ./frontend/dist:/usr/share/nginx/html
+    depends_on:
+      - api-gateway
+
+  prometheus:
+    image: prom/prometheus:latest
+    ports:
+      - "9090:9090"
+    volumes:
+      - ./prometheus/prometheus.yml:/etc/prometheus/prometheus.yml
+    depends_on:
+      - api-gateway
+
+  grafana:
+    image: grafana/grafana:latest
+    ports:
+      - "3001:3000"
+    environment:
+      GF_SECURITY_ADMIN_PASSWORD: admin
+    volumes:
+      - grafanadata:/var/lib/grafana
+    depends_on:
+      - prometheus
+
+volumes:
+  pgdata:
+  grafanadata:

@@ -1,0 +1,892 @@
+
+ ┌───────────────────────────────────────────────────┐ 
+ │                   event-service                   │ 
+ │                   Fiber v2.52.5                   │ 
+ │               http://127.0.0.1:8084               │ 
+ │       (bound on host 0.0.0.0 and port 8084)       │ 
+ │                                                   │ 
+ │ Handlers ............ 11  Processes ........... 1 │ 
+ │ Prefork ....... Disabled  PID .............. 1880 │ 
+ └───────────────────────────────────────────────────┘ 
+
+19:08:58 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:08:59 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:09:01 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:09:03 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:09:04 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:09:04 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:09:07 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:09:09 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:09:10 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:09:13 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:09:14 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:09:16 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:09:19 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:09:19 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:09:22 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:09:24 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:09:25 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:09:28 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:09:29 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:09:31 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:09:34 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:09:34 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:09:37 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:09:39 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:09:40 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:09:43 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:09:44 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:09:46 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:09:49 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:09:49 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:09:52 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:09:54 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:09:55 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:09:58 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:09:59 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:10:01 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:10:04 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:10:04 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:10:07 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:10:09 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:10:10 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:10:13 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:10:14 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:10:16 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:10:19 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:10:19 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:10:22 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:10:24 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:10:25 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:10:28 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:10:29 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:10:31 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:10:34 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:10:34 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:10:37 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:10:39 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:10:40 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:10:43 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:10:44 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:10:46 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:10:49 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:10:49 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:10:52 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:10:54 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:10:55 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:10:58 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:10:59 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:11:01 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:11:04 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:11:04 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:11:07 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:11:09 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:11:10 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:11:13 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:11:14 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:11:16 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:11:19 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:11:19 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:11:22 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:11:24 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:11:25 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:11:28 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:11:29 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:11:31 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:11:34 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:11:34 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:11:37 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:11:39 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:11:40 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:11:43 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:11:44 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:11:46 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:11:49 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:11:49 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:11:52 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:11:54 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:11:55 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:11:58 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:11:59 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:12:01 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:12:04 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:12:04 | 200 |         523µs | 127.0.0.1 | GET | /health | -
+19:12:07 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:12:09 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:12:10 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:12:13 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:12:14 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:12:16 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:12:19 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:12:19 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:12:22 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:12:24 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:12:25 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:12:28 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:12:29 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:12:31 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:12:34 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:12:34 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:12:37 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:12:39 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:12:40 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:12:43 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:12:44 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:12:46 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:12:46 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:12:46 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:12:48 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:12:49 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:12:49 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:12:49 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:12:49 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:12:52 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:12:52 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:12:52 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:12:54 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:12:55 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:12:55 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:12:55 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:12:58 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:12:58 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:12:58 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:12:59 | 200 |         517µs | 127.0.0.1 | GET | /health | -
+19:13:01 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:01 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:01 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:13:04 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:04 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:04 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:13:04 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:13:07 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:07 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:07 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:13:09 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:13:10 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:10 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:10 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:13:13 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:13 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:13 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:13:14 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:13:16 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:16 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:16 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:13:19 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:19 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:19 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:13:19 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:13:22 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:22 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:22 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:13:24 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:13:25 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:25 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:25 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:13:28 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:28 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:28 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:13:29 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:13:31 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:31 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:31 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:13:34 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:34 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:34 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:13:34 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:13:37 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:37 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:37 | 200 |       825.1µs | 127.0.0.1 | GET | /health | -
+19:13:39 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:13:40 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:40 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:40 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:13:43 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:43 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:43 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:13:44 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:13:46 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:46 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:46 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:13:49 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:49 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:49 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:13:49 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:13:52 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:52 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:52 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:13:54 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:13:55 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:55 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:55 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:13:58 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:58 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:13:58 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:13:59 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:14:01 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:01 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:01 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:14:04 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:04 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:04 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:14:04 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:14:07 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:07 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:07 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:14:09 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:14:10 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:10 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:10 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:14:13 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:13 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:13 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:14:14 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:14:16 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:16 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:16 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:14:19 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:19 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:19 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:14:19 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:14:22 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:22 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:22 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:14:24 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:14:25 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:25 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:25 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:14:28 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:28 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:28 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:14:29 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:14:31 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:31 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:31 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:14:34 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:34 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:34 | 200 |       616.7µs | 127.0.0.1 | GET | /health | -
+19:14:34 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:14:37 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:37 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:37 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:14:39 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:14:40 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:40 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:40 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:14:43 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:43 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:43 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:14:44 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:14:46 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:46 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:46 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:14:49 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:49 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:49 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:14:49 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:14:52 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:52 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:52 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:14:54 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:14:55 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:55 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:55 | 200 |         573µs | 127.0.0.1 | GET | /health | -
+19:14:58 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:58 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:14:58 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:14:59 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:15:01 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:01 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:01 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:15:04 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:04 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:04 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:15:04 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:15:07 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:07 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:07 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:15:09 | 200 |       556.2µs | 127.0.0.1 | GET | /health | -
+19:15:10 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:10 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:10 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:15:13 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:13 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:13 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:15:14 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:15:16 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:16 | 200 |       519.3µs | 127.0.0.1 | GET | /events | -
+19:15:16 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:15:19 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:19 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:20 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:15:20 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:15:22 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:22 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:22 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:15:25 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:15:25 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:25 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:26 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:15:28 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:28 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:28 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:15:29 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:15:31 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:31 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:31 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:15:34 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:34 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:34 | 200 |       955.1µs | 127.0.0.1 | GET | /health | -
+19:15:34 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:15:37 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:37 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:37 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:15:39 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:15:40 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:40 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:40 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:15:43 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:43 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:43 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:15:44 | 200 |       542.6µs | 127.0.0.1 | GET | /health | -
+19:15:46 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:46 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:46 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:15:49 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:49 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:49 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:15:49 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:15:52 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:52 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:52 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:15:54 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:15:55 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:55 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:55 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:15:58 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:58 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:15:58 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:15:59 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:16:01 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:16:01 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:16:01 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:16:04 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:16:04 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:16:04 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:16:04 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:16:07 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:16:07 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:16:07 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:16:10 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:16:10 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:16:10 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:16:10 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:16:13 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:16:13 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:16:13 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:16:14 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:16:16 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:16:16 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:16:16 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:16:19 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:16:19 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:16:19 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:16:19 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:16:22 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:16:22 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:16:22 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:16:25 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:16:25 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:16:25 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:16:25 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:16:28 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:16:28 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:16:28 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:16:29 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:16:31 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:16:31 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:16:31 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:16:34 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:16:34 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:16:34 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:16:34 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:16:37 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:16:37 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:16:37 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:16:40 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:16:40 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:16:40 | 200 |            0s | 127.0.0.1 | GET | /events | -
+19:16:40 | 200 |       518.7µs | 127.0.0.1 | GET | /health | -
+19:16:42 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:16:42 | 201 |      3.8792ms | 127.0.0.1 | POST | /events | -
+19:16:43 | 500 |       1.025ms | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:16:43 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:16:43 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:16:45 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:16:46 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:16:46 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:16:46 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:16:49 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:16:49 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:16:49 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:16:49 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:16:52 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:16:52 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:16:52 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:16:55 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:16:55 | 500 |       876.8µs | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:16:55 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:16:55 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:16:58 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:16:58 | 500 |      1.0262ms | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:16:58 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:16:59 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:17:01 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:01 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:01 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:17:04 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:04 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:04 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:17:04 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:17:07 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:07 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:07 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:17:09 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:17:10 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:10 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:10 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:17:13 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:13 | 500 |      1.0042ms | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:13 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:17:14 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:17:16 | 500 |       811.6µs | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:16 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:16 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:17:17 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:19 | 500 |         822µs | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:19 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:17:20 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:20 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:20 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:17:22 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:23 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:24 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:17:25 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:26 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:28 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:29 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:29 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:17:31 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:32 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:33 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:33 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:17:34 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:34 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:17:36 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:36 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:17:37 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:39 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:39 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:17:39 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:17:40 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:41 | 404 |      3.9304ms | 127.0.0.1 | POST | /__toggle | Cannot POST /__toggle
+19:17:42 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:42 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:17:43 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:44 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:17:44 | 404 |            0s | 127.0.0.1 | POST | /__toggle | Cannot POST /__toggle
+19:17:45 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:45 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:17:46 | 500 |       714.1µs | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:48 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:48 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:17:49 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:49 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:17:51 | 500 |       679.8µs | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:51 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:17:52 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:54 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:54 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:17:54 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:17:55 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:57 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:57 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:17:58 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:17:59 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:00 | 500 |       584.1µs | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:18:00 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:00 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:00 | 201 |            0s | 127.0.0.1 | POST | /events | -
+19:18:01 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:18:02 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:02 | 201 |            0s | 127.0.0.1 | POST | /events | -
+19:18:03 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:18:03 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:04 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:18:04 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:04 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:05 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:05 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:06 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:06 | 200 |       520.1µs | 127.0.0.1 | GET | /health | -
+19:18:06 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:06 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:18:06 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:06 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:06 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:06 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:07 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:07 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:18:08 | 404 |            0s | 127.0.0.1 | POST | /__toggle | Cannot POST /__toggle
+19:18:09 | 404 |            0s | 127.0.0.1 | POST | /__simulate/error | Cannot POST /__simulate/error
+19:18:09 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:18:09 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:09 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:10 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:18:12 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:18:12 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:13 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:18:14 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:15 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:18:15 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:16 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:18:18 | 404 |            0s | 127.0.0.1 | POST | /__simulate/reset | Cannot POST /__simulate/reset
+19:18:18 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:18:18 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:19 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:18:19 | 201 |            0s | 127.0.0.1 | POST | /events | -
+19:18:19 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:19 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:20 | 201 |            0s | 127.0.0.1 | POST | /events | -
+19:18:20 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:21 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:18:21 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:22 | 201 |            0s | 127.0.0.1 | POST | /events | -
+19:18:22 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:22 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:18:24 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:18:24 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:24 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:25 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:18:25 | 404 |            0s | 127.0.0.1 | POST | /__toggle | Cannot POST /__toggle
+19:18:25 | 404 |            0s | 127.0.0.1 | POST | /__simulate/latency | Cannot POST /__simulate/latency
+19:18:26 | 500 |       508.9µs | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:18:28 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:18:29 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:29 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:18:30 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:18:30 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:31 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:18:33 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:18:33 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:34 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:18:34 | 200 |       712.3µs | 127.0.0.1 | GET | /health | -
+19:18:34 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:18:34 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:36 | 201 |       576.3µs | 127.0.0.1 | POST | /events | -
+19:18:36 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:37 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:18:37 | 201 |            0s | 127.0.0.1 | POST | /events | -
+19:18:37 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:37 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:18:37 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:38 | 201 |            0s | 127.0.0.1 | POST | /events | -
+19:18:38 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:39 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:40 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:18:40 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:18:40 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:40 | 404 |            0s | 127.0.0.1 | POST | /__simulate/error | Cannot POST /__simulate/error
+19:18:41 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:18:43 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:18:44 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:44 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:18:45 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:18:45 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:46 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:18:49 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:18:49 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:52 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:18:52 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:18:52 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:54 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:55 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:18:55 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:18:55 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:58 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:18:58 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:18:58 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:18:59 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:19:01 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:19:01 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:19:01 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:19:04 | 500 |       924.3µs | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:19:04 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:19:04 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:19:04 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:19:07 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:19:07 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:19:07 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:19:09 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:19:10 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:19:10 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:19:10 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:19:13 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:19:13 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:19:13 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:19:14 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:19:16 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:19:16 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:19:16 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:19:19 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:19:19 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:19:19 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:19:19 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:19:22 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:19:22 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:19:22 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:19:24 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:19:25 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:19:25 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:19:25 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:19:28 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:19:28 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:19:28 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:19:29 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:19:31 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:19:31 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:19:31 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:19:34 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:19:34 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:19:34 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:19:34 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:19:37 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:19:37 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:19:37 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:19:39 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:19:40 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:19:40 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:19:40 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:19:43 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:19:43 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:19:43 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:19:44 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:19:46 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:19:46 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:19:46 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:19:49 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:19:49 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:19:49 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:19:49 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:19:52 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:19:52 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:19:52 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:19:54 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:19:55 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:19:55 | 500 |       505.9µs | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:19:55 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:19:58 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:19:58 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:19:58 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:19:59 | 200 |         732µs | 127.0.0.1 | GET | /health | -
+19:20:01 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:20:01 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:20:01 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:20:04 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:20:04 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:20:04 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:20:04 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:20:07 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:20:07 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:20:07 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:20:10 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:20:10 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:20:11 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:20:11 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:20:13 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:20:14 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:20:14 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:20:15 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:20:16 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:20:17 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:20:17 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:20:19 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:20:20 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:20:20 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:20:20 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:20:22 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:20:23 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:20:23 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:20:24 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:20:25 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:20:26 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:20:26 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:20:28 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:20:29 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:20:29 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:20:29 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:20:31 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:20:32 | 500 |       672.3µs | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:20:32 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:20:34 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:20:34 | 200 |       541.8µs | 127.0.0.1 | GET | /health | -
+19:20:35 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:20:35 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:20:37 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:20:38 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:20:38 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:20:39 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:20:40 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:20:41 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:20:41 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:20:43 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:20:44 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:20:44 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:20:44 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:20:46 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:20:47 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:20:47 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:20:49 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:20:49 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:20:50 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:20:50 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:20:52 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:20:53 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:20:53 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:20:54 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:20:55 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:20:56 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:20:56 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:20:58 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:20:59 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:20:59 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:20:59 | 200 |       647.7µs | 127.0.0.1 | GET | /health | -
+19:21:01 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:21:02 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:21:02 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:21:04 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:21:04 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:21:05 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:21:05 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:21:07 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:21:08 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:21:08 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:21:09 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:21:10 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:21:11 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:21:11 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:21:13 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:21:14 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:21:14 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:21:14 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:21:16 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:21:17 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:21:17 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:21:19 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:21:19 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:21:20 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:21:20 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:21:22 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:21:23 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:21:23 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:21:24 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:21:25 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:21:26 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:21:26 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:21:28 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:21:29 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:21:29 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:21:29 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:21:31 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:21:32 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:21:32 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:21:34 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:21:34 | 200 |       682.7µs | 127.0.0.1 | GET | /health | -
+19:21:35 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:21:35 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:21:37 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:21:38 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:21:38 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:21:39 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:21:40 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:21:41 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:21:41 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:21:43 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:21:44 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:21:44 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:21:44 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:21:46 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:21:47 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:21:47 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:21:49 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:21:49 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:21:50 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:21:50 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:21:52 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:21:53 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:21:53 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:21:54 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:21:55 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:21:56 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:21:56 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:21:58 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:21:59 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:21:59 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:21:59 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:22:01 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:22:02 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:22:02 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:22:04 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:22:04 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:22:05 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:22:05 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:22:07 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:22:08 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:22:08 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:22:09 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:22:10 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:22:11 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:22:11 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:22:13 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:22:14 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:22:14 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:22:14 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:22:16 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:22:17 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:22:17 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:22:19 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:22:19 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:22:20 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:22:20 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:22:22 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:22:23 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:22:23 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:22:24 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:22:25 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:22:26 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:22:26 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:22:28 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:22:29 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:22:29 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:22:29 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:22:31 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:22:32 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:22:32 | 200 |       559.9µs | 127.0.0.1 | GET | /health | -
+19:22:34 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:22:34 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:22:35 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:22:35 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:22:37 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:22:38 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'L' looking for beginning of value
+19:22:38 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:22:39 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:22:40 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:22:43 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:22:44 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:22:46 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:22:49 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:22:49 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:22:52 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:22:54 | 200 |            0s | 127.0.0.1 | GET | /health | -
+19:22:55 | 500 |            0s | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
+19:22:58 | 500 |      1.1479ms | 127.0.0.1 | GET | /events | json: error calling MarshalJSON for type json.RawMessage: invalid character 'S' looking for beginning of value
